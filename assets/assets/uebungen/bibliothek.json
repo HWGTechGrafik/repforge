@@ -1,0 +1,2253 @@
+{
+ "typ": "repforge-uebungen",
+ "version": "1.0",
+ "mitBildern": true,
+ "uebungen": [
+  {
+   "name": "Ab Wheel Rollout",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch",
+    "Rücken"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Ab_Wheel_Rollout"
+  },
+  {
+   "name": "Abduktoren Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Gesäß"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Abduktoren_Maschine"
+  },
+  {
+   "name": "Adduktoren Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Adduktoren_Maschine"
+  },
+  {
+   "name": "Aufrechtes Rudern",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern",
+    "Rücken"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 10,
+   "notiz": "",
+   "bild": "animation:Aufrechtes_Rudern"
+  },
+  {
+   "name": "Ausfallschritte",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Ausfallschritte_Kurzhanteln"
+  },
+  {
+   "name": "Ausfallschritte (Lunges)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Ausfallschritte_Kurzhanteln"
+  },
+  {
+   "name": "Bankdrücken (Kurzhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust",
+    "Trizeps",
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Bankdruecken_Kurzhanteln"
+  },
+  {
+   "name": "Bankdrücken (Langhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust",
+    "Trizeps",
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 6.3,
+   "notiz": "",
+   "bild": "animation:Bankdruecken_Langhantel"
+  },
+  {
+   "name": "Battle Ropes",
+   "art": "Cardio",
+   "muskelgruppen": [
+    "Schultern",
+    "Ganzkörper"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Battle_Ropes"
+  },
+  {
+   "name": "Bauch-Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Bauchpresse_Maschine"
+  },
+  {
+   "name": "Bauchpresse Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Bauchpresse_Maschine"
+  },
+  {
+   "name": "Bauchpresse am Kabelzug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Bauchpresse_am_Kabelzug"
+  },
+  {
+   "name": "Beinbeugen liegend",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Beinbeuger"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Beinbeuger_Maschine"
+  },
+  {
+   "name": "Beinbeuger Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Beinbeuger"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Beinbeuger_Maschine"
+  },
+  {
+   "name": "Beinbeuger sitzend",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Beinbeuger"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Beinbeuger_sitzend"
+  },
+  {
+   "name": "Beinheben hängend",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Beinheben_haengend"
+  },
+  {
+   "name": "Beinheben im Hang",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Beinheben_haengend"
+  },
+  {
+   "name": "Beinheben liegend",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Beinheben_liegend"
+  },
+  {
+   "name": "Beinpresse",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß",
+    "Beinbeuger"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Beinpresse"
+  },
+  {
+   "name": "Beinpressen",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Beinpresse"
+  },
+  {
+   "name": "Beinstrecken",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Beinstrecker"
+  },
+  {
+   "name": "Beinstrecker",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Beinstrecker"
+  },
+  {
+   "name": "Bird Dog",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch",
+    "Rücken",
+    "Gesäß"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Bird_Dog"
+  },
+  {
+   "name": "Bizeps Curls (Kurzhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Bizepscurls_Kurzhantel"
+  },
+  {
+   "name": "Bizeps Curls (SZ-Stange)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bizeps",
+    "Unterarme"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 10,
+   "notiz": "",
+   "bild": "animation:Bizeps_Curls_SZ_Stange"
+  },
+  {
+   "name": "Bizeps Curls am Kabelzug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Bizeps_Curls_am_Kabelzug"
+  },
+  {
+   "name": "Bizepscurls (Kurzhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bizeps",
+    "Unterarme"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Bizepscurls_Kurzhantel"
+  },
+  {
+   "name": "Brustpresse Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust",
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Brustpresse_Maschine"
+  },
+  {
+   "name": "Brustpresse am Kabelzug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust",
+    "Trizeps",
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Brustpresse_am_Kabelzug"
+  },
+  {
+   "name": "Bulgarian Split Squat",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Bulgarian_Split_Squat"
+  },
+  {
+   "name": "Burpees",
+   "art": "Cardio",
+   "muskelgruppen": [
+    "Ganzkörper"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Burpees"
+  },
+  {
+   "name": "Butterfly Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Butterfly_Maschine"
+  },
+  {
+   "name": "Crosstrainer",
+   "art": "Cardio",
+   "muskelgruppen": [
+    "Ganzkörper"
+   ],
+   "metrik": "distanzZeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Crosstrainer"
+  },
+  {
+   "name": "Crunches",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Crunches"
+  },
+  {
+   "name": "Crunches am Kabel (kniend)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Bauchpresse_am_Kabelzug"
+  },
+  {
+   "name": "Curls mit Langhantel",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bizeps",
+    "Unterarme"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 6.3,
+   "notiz": "",
+   "bild": "animation:Langhantel_Bizeps"
+  },
+  {
+   "name": "Curls mit Mittellanger SZ-Stange Schmalgriff",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bizeps",
+    "Unterarme"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 10,
+   "notiz": "",
+   "bild": "animation:Bizeps_Curls_SZ_Stange"
+  },
+  {
+   "name": "Dead Bug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Dead_Bug"
+  },
+  {
+   "name": "Deadlifts mit Langhantel",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Beinbeuger",
+    "Gesäß"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Kreuzheben"
+  },
+  {
+   "name": "Dehnen: Beinbeuger",
+   "art": "Stretching",
+   "muskelgruppen": [
+    "Beinbeuger"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Dehnen_Beinbeuger"
+  },
+  {
+   "name": "Dehnen: Brust",
+   "art": "Stretching",
+   "muskelgruppen": [
+    "Brust",
+    "Schultern"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Dehnen_Brust"
+  },
+  {
+   "name": "Dehnen: Hüftbeuger",
+   "art": "Stretching",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Dehnen_Hueftbeuger"
+  },
+  {
+   "name": "Dehnen: Waden",
+   "art": "Stretching",
+   "muskelgruppen": [
+    "Waden"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Dehnen_Waden"
+  },
+  {
+   "name": "Dips",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust",
+    "Trizeps"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Dips"
+  },
+  {
+   "name": "Dips Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps",
+    "Brust"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Dips_Maschine"
+  },
+  {
+   "name": "Enges Bankdrücken",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps",
+    "Brust"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Enges_Bankdruecken_Langhantel"
+  },
+  {
+   "name": "Enges Bankdrücken (Langhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps",
+    "Brust",
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "Griff ca. schulterbreit, Ellbogen nah am Körper.",
+   "bild": "animation:Enges_Bankdruecken_Langhantel"
+  },
+  {
+   "name": "Face Pulls",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern",
+    "Rücken"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Facepulls_Kabel"
+  },
+  {
+   "name": "Facepulls (Kabel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern",
+    "Rücken"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "Mit Seil, Rolle auf Kopfhöhe.",
+   "bild": "animation:Facepulls_Kabel"
+  },
+  {
+   "name": "Fahrrad (Hometrainer)",
+   "art": "Cardio",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Beinbeuger",
+    "Waden"
+   ],
+   "metrik": "distanzZeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Fahrrad_Hometrainer"
+  },
+  {
+   "name": "Farmer's Walk",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Unterarme",
+    "Ganzkörper"
+   ],
+   "metrik": "zeitGewicht",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Farmers_Walk"
+  },
+  {
+   "name": "Faszienrolle: Oberschenkel",
+   "art": "Stretching",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Beinbeuger"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Faszienrolle_Oberschenkel"
+  },
+  {
+   "name": "Faszienrolle: Rücken",
+   "art": "Stretching",
+   "muskelgruppen": [
+    "Rücken"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Faszienrolle_Ruecken"
+  },
+  {
+   "name": "Fersenheben stehend an Multipresse",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Waden"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Wadenheben_stehend"
+  },
+  {
+   "name": "Fersenhen an der Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Waden"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Wadenheben_stehend"
+  },
+  {
+   "name": "Fliegende (Kurzhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Fliegende_Kurzhanteln"
+  },
+  {
+   "name": "Fliegende am Kabelzug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Fliegende_am_Kabelzug"
+  },
+  {
+   "name": "Frontheben",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Frontheben_Kurzhanteln"
+  },
+  {
+   "name": "Frontkniebeuge",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Frontkniebeuge"
+  },
+  {
+   "name": "Glute Bridge",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Gesäß",
+    "Beinbeuger"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Glute_Bridge"
+  },
+  {
+   "name": "Good Mornings",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Beinbeuger",
+    "Gesäß",
+    "Rücken"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Good_Mornings"
+  },
+  {
+   "name": "Hackenschmidt-Kniebeuge",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Hackenschmidt_Kniebeuge"
+  },
+  {
+   "name": "Hammer Curls",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bizeps",
+    "Unterarme"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Hammercurls_Kurzhantel"
+  },
+  {
+   "name": "Hammercurls (Kurzhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bizeps",
+    "Unterarme"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Hammercurls_Kurzhantel"
+  },
+  {
+   "name": "Handgelenk Curls",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Unterarme"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Handgelenk_Curls"
+  },
+  {
+   "name": "Hip Thrust",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Gesäß",
+    "Beinbeuger",
+    "Quadrizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Hip_Thrust_Langhantel"
+  },
+  {
+   "name": "Hometrainer",
+   "art": "Cardio",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Beinbeuger",
+    "Waden"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Fahrrad_Hometrainer"
+  },
+  {
+   "name": "Hängen an der Stange",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Unterarme",
+    "Rücken"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Haengen_an_der_Stange"
+  },
+  {
+   "name": "Kabel-Flys",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust",
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "Rollen auf Brusthöhe oder leicht darüber.",
+   "bild": "animation:Fliegende_am_Kabelzug"
+  },
+  {
+   "name": "Kabelrudern (sitzend)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Kabelrudern_Sitzend"
+  },
+  {
+   "name": "Katze-Kuh",
+   "art": "Stretching",
+   "muskelgruppen": [
+    "Rücken",
+    "Bauch"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Katze_Kuh"
+  },
+  {
+   "name": "Kettlebell Squat",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß",
+    "Bauch"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Kettlebell_Squat"
+  },
+  {
+   "name": "Kettlebell Swing",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Gesäß",
+    "Beinbeuger",
+    "Ganzkörper"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Kettlebell_Swing"
+  },
+  {
+   "name": "Kickbacks am Kabelzug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Gesäß"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Kickbacks_am_Kabelzug"
+  },
+  {
+   "name": "Klimmzug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "Bei Bedarf mit Klimmzugband/Assistenz unterstützt.",
+   "bild": "animation:Klimmzug_Obergriff"
+  },
+  {
+   "name": "Klimmzüge",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Klimmzug_Obergriff"
+  },
+  {
+   "name": "Klimmzüge (Untergriff)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Klimmzug_Untergriff"
+  },
+  {
+   "name": "Kniebeuge (Langhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß",
+    "Beinbeuger"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Kniebeuge_Langhantel"
+  },
+  {
+   "name": "Konzentrationscurls",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Konzentrationscurls"
+  },
+  {
+   "name": "Kreuzheben",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Gesäß",
+    "Beinbeuger",
+    "Ganzkörper"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Kreuzheben"
+  },
+  {
+   "name": "Kurzhantelrudern einarmig",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Kurzhantelrudern_Einarmig"
+  },
+  {
+   "name": "Käfer (Bicycle Crunches)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Kaefer_Bicycle_Crunches"
+  },
+  {
+   "name": "Langhantelrudern",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Langhantelrudern"
+  },
+  {
+   "name": "Lat-Ziehen mit engem Griff",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Latziehen_eng_Untergriff"
+  },
+  {
+   "name": "Latziehen",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Latziehen_Obergriff"
+  },
+  {
+   "name": "Latziehen (eng, Untergriff)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Latziehen_eng_Untergriff"
+  },
+  {
+   "name": "Latzug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Latziehen_Obergriff"
+  },
+  {
+   "name": "Laufband",
+   "art": "Cardio",
+   "muskelgruppen": [
+    "Ganzkörper"
+   ],
+   "metrik": "distanzZeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Laufband"
+  },
+  {
+   "name": "Laufen (draußen)",
+   "art": "Cardio",
+   "muskelgruppen": [
+    "Ganzkörper"
+   ],
+   "metrik": "distanzZeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Laufen_draussen"
+  },
+  {
+   "name": "Liegestütze",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust",
+    "Trizeps",
+    "Schultern"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Liegestuetze"
+  },
+  {
+   "name": "Military Press",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern",
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Schulterdruecken_Langhantel"
+  },
+  {
+   "name": "Mountain Climbers",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch",
+    "Ganzkörper"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Mountain_Climbers"
+  },
+  {
+   "name": "Nackenheben (Shrugs)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Nackenheben_Langhantel"
+  },
+  {
+   "name": "Nordic Hamstring Curls",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Beinbeuger"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Nordic_Hamstring_Curls"
+  },
+  {
+   "name": "Pallof Press",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Pallof_Press_Kabel"
+  },
+  {
+   "name": "Pallof Press (Kabel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Pallof_Press_Kabel"
+  },
+  {
+   "name": "Reverse Butterfly",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern",
+    "Rücken"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Reverse_Butterfly"
+  },
+  {
+   "name": "Reverse Handgelenk Curls",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Unterarme"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Reverse_Handgelenk_Curls"
+  },
+  {
+   "name": "Rudergerät (Concept 2)",
+   "art": "Cardio",
+   "muskelgruppen": [
+    "Ganzkörper"
+   ],
+   "metrik": "distanzZeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Rudergeraet_Concept_2"
+  },
+  {
+   "name": "Rudermaschine breiter Griff",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Sitzendes_Rudern_breit"
+  },
+  {
+   "name": "Rudern Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Rudern_Maschine"
+  },
+  {
+   "name": "Rumänisches Kreuzheben",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Beinbeuger",
+    "Gesäß",
+    "Rücken"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Rumaenisches_Kreuzheben_Langhantel"
+  },
+  {
+   "name": "Rumänisches Kreuzheben (Langhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Beinbeuger",
+    "Gesäß",
+    "Rücken"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 6.3,
+   "notiz": "",
+   "bild": "animation:Rumaenisches_Kreuzheben_Langhantel"
+  },
+  {
+   "name": "Russian Twist",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Russian_Twist"
+  },
+  {
+   "name": "Rückenstrecker (Hyperextension)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Gesäß",
+    "Beinbeuger"
+   ],
+   "metrik": "nurWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Rueckenstrecker_Hyperextension"
+  },
+  {
+   "name": "Schrägbankdrücken (Kurzhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust",
+    "Schultern",
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Schraegbankdruecken_Kurzhantel"
+  },
+  {
+   "name": "Schrägbankdrücken (Langhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust",
+    "Schultern",
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Schraegbankdruecken_Langhantel"
+  },
+  {
+   "name": "Schrägbankdrücken am Gerät",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Brust",
+    "Schultern",
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": ""
+  },
+  {
+   "name": "Schulterdrücken",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern",
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Schulterdruecken_Kurzhantel"
+  },
+  {
+   "name": "Schulterdrücken (Kurzhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern",
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": 2.5,
+   "notiz": "",
+   "bild": "animation:Schulterdruecken_Kurzhantel"
+  },
+  {
+   "name": "Schulterdrücken (Langhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern",
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 20,
+   "notiz": "",
+   "bild": "animation:Schulterdruecken_Langhantel"
+  },
+  {
+   "name": "Schulterdrücken Maschine",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern",
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Schulterdruecken_Maschine"
+  },
+  {
+   "name": "Scott Curls",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 10,
+   "notiz": "",
+   "bild": "animation:Scott_Curls"
+  },
+  {
+   "name": "Seilspringen",
+   "art": "Cardio",
+   "muskelgruppen": [
+    "Waden",
+    "Ganzkörper"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Seilspringen"
+  },
+  {
+   "name": "Seitheben",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Seitheben_Kurzhantel"
+  },
+  {
+   "name": "Seitheben (Kurzhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Seitheben_Kurzhantel"
+  },
+  {
+   "name": "Seitheben am Kabelzug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Seitheben_am_Kabelzug"
+  },
+  {
+   "name": "Seitstütz",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Seitstuetz"
+  },
+  {
+   "name": "Seitwärtsheben der Arme am Gerät",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": ""
+  },
+  {
+   "name": "Sitzendes Rudern (breit)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Schultern"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Sitzendes_Rudern_breit"
+  },
+  {
+   "name": "Sitzendes Rudern (eng)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Kabelrudern_Sitzend"
+  },
+  {
+   "name": "Step Ups",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Step_Ups"
+  },
+  {
+   "name": "Stepper",
+   "art": "Cardio",
+   "muskelgruppen": [
+    "Quadrizeps",
+    "Gesäß"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Stepper"
+  },
+  {
+   "name": "Stirndrücken (French Press)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "langhantel",
+   "stangeKg": 10,
+   "notiz": "",
+   "bild": "animation:Stirndruecken_French_Press"
+  },
+  {
+   "name": "T-Bar Rudern",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Bizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:T_Bar_Rudern"
+  },
+  {
+   "name": "Taubenstellung",
+   "art": "Stretching",
+   "muskelgruppen": [
+    "Gesäß"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Taubenstellung"
+  },
+  {
+   "name": "Trizeps Kickbacks",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Trizeps_Kickbacks"
+  },
+  {
+   "name": "Trizeps Konzentration am Seilzug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": ""
+  },
+  {
+   "name": "Trizepsdrücken (Kabelzug)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Trizepsdruecken_Kabelzug"
+  },
+  {
+   "name": "Trizepsdrücken am Kabel (Seil)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Trizepsdruecken_Kabelzug"
+  },
+  {
+   "name": "Trizepsdrücken am Kabel (Stange)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Trizepsdruecken_am_Kabel_Stange"
+  },
+  {
+   "name": "Trizepsdrücken am Seilzug schmaler Griff (V)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Trizepsdruecken_Kabelzug"
+  },
+  {
+   "name": "Unterarmstütz (Plank)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Bauch",
+    "Ganzkörper"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Unterarmstuetz_Plank"
+  },
+  {
+   "name": "Vorgebeugtes Seitheben",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Schultern",
+    "Rücken"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Vorgebeugtes_Seitheben"
+  },
+  {
+   "name": "Wadenheben (Kurzhantel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Waden"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "Stehend, einbeinig oder beidbeinig auf Erhöhung.",
+   "bild": "animation:Wadenheben_Kurzhanteln"
+  },
+  {
+   "name": "Wadenheben an der Beinpresse",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Waden"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Wadenheben_an_der_Beinpresse"
+  },
+  {
+   "name": "Wadenheben sitzend",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Waden"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Wadenheben_sitzend"
+  },
+  {
+   "name": "Wadenheben stehend",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Waden"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Wadenheben_stehend"
+  },
+  {
+   "name": "Wandsitz",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Quadrizeps"
+   ],
+   "metrik": "zeit",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Wandsitz"
+  },
+  {
+   "name": "Überkopf Trizepsdrücken",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "kurzhantel",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Ueberkopf_Trizepsdruecken"
+  },
+  {
+   "name": "Überkopf-Trizepsstrecken (Kabel)",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Trizeps"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "frei",
+   "stangeKg": null,
+   "notiz": "Mit Seil, vom unteren Rollenzug.",
+   "bild": "animation:Ueberkopf_Trizepsstrecken_Kabel"
+  },
+  {
+   "name": "Überzüge am Kabelzug",
+   "art": "Kraft",
+   "muskelgruppen": [
+    "Rücken",
+    "Brust"
+   ],
+   "metrik": "gewichtWdh",
+   "gewichtsaufbau": "maschine",
+   "stangeKg": null,
+   "notiz": "",
+   "bild": "animation:Ueberzuege_am_Kabelzug"
+  }
+ ],
+ "fruehereImporte": {
+  "animation:Ab_Wheel_Rollout": {
+   "laenge": 36183,
+   "ende": "OZHfONblq7CG2s6TSm2NDFfCwOCafGDIijHtP/B6qZ0AAA=="
+  },
+  "animation:Abduktoren_Maschine": {
+   "laenge": 51651,
+   "ende": "C95TZlYWJI6COZorDPvTdrLInxC1gSAo82FmUVxI12kowAA="
+  },
+  "animation:Adduktoren_Maschine": {
+   "laenge": 63435,
+   "ende": "ivZykuFROfF+4GTUAi3mVGZgSYSnlWAYAt/mqtCGVWyaAAA="
+  },
+  "animation:Aufrechtes_Rudern": {
+   "laenge": 47895,
+   "ende": "9+EzmR/5lftPaMWVTl8fObUL4zdxexPJPLAFer75Q1AAAA=="
+  },
+  "animation:Ausfallschritte_Kurzhanteln": {
+   "laenge": 137375,
+   "ende": "4oNf8Yvo/rczHB+aoi+2EfhZAF6TMR57K5yrvNMnT0gAAA=="
+  },
+  "animation:Bankdruecken_Kurzhanteln": {
+   "laenge": 39783,
+   "ende": "qfSeHe/FqOKF3oi+zOKEn8vWth+cd6mgD8pbFt6JSBITkAAA"
+  },
+  "animation:Bankdruecken_Langhantel": {
+   "laenge": 67627,
+   "ende": "JnEBRrUpFX0NO5JToNafhNOqW/D8cZX+c7+wc5kQZppAAAA="
+  },
+  "animation:Battle_Ropes": {
+   "laenge": 32103,
+   "ende": "UNjoeO/cEnVQDQ/bqBZlFsxM2SHg4toEAoy0/G2Zxdn5gAAA"
+  },
+  "animation:Bauchpresse_Maschine": {
+   "laenge": 66975,
+   "ende": "d+3+UUsd5OaPhWyEKwKV11LABYRFpBu6jZT8QyBCbwy3PCAA"
+  },
+  "animation:Bauchpresse_am_Kabelzug": {
+   "laenge": 57999,
+   "ende": "Q+grr/L5TRxAvS7a9CLvIzUpVuG1uBwh9zjFtBlpNaAAAA=="
+  },
+  "animation:Beinbeuger_Maschine": {
+   "laenge": 51123,
+   "ende": "+a3t8Jdg86xZz7Z1Hf5Q5sPtV3hE598C+l/N4TVULq3AAAA="
+  },
+  "animation:Beinbeuger_sitzend": {
+   "laenge": 60951,
+   "ende": "w16vSDCIrl0rxSvX1UbVghgAzvw3PRnwpG+y4uWncaAAAA=="
+  },
+  "animation:Beinheben_haengend": {
+   "laenge": 40343,
+   "ende": "LqHFcq1LasX92FaBu+svXZI6tm1xUtgjz16+UCvIC/b4AA=="
+  },
+  "animation:Beinheben_liegend": {
+   "laenge": 27975,
+   "ende": "TDItFiDRSLUEQSiSYdWYWKhxrgXHr+fT3P2BpsvVwqyxkgAA"
+  },
+  "animation:Beinpresse": {
+   "laenge": 68763,
+   "ende": "ZaTgQKtMA7hHWgPOPT08IRC+hFRvsq5DHuK04Hlp+K1AAAA="
+  },
+  "animation:Beinstrecker": {
+   "laenge": 57567,
+   "ende": "m5s5j99VNvGLdCK/JWAMA+K2bXY5Spg11R6XRVceponNuAAA"
+  },
+  "animation:Bird_Dog": {
+   "laenge": 65267,
+   "ende": "xGSTKW8w1G3GrKeYKpAZatktqbUbAFZBSkaqP+LC/kz0gAA="
+  },
+  "animation:Bizepscurls_Kurzhantel": {
+   "laenge": 32691,
+   "ende": "/NKVORKwfxCu5P3c7WoAI1pNjpfO3X9lOPjqTjeXwO6oAAA="
+  },
+  "animation:Bizeps_Curls_SZ_Stange": {
+   "laenge": 41575,
+   "ende": "vAyPY0mg85NiJiyUU5fCRm+fuu50k5OgWlAioDM6mIQIAA=="
+  },
+  "animation:Bizeps_Curls_am_Kabelzug": {
+   "laenge": 40923,
+   "ende": "CNXOdCU7ifLwjRU3u8QUALm7EdoSeFyxnRyqf5geMXfgAAA="
+  },
+  "animation:Brustpresse_Maschine": {
+   "laenge": 65807,
+   "ende": "gSbwD8+CnFQ8bxauqFKGHKAehtwGEkwXzzgKC61d83ZUMAAA"
+  },
+  "animation:Brustpresse_am_Kabelzug": {
+   "laenge": 41699,
+   "ende": "CYZeS+/tOmXm/IPm+wlB3eXdTQmVcYY0Ca6zjx53d1RAAAA="
+  },
+  "animation:Bulgarian_Split_Squat": {
+   "laenge": 48647,
+   "ende": "+r3N9xsSnoJBAbPDMUFmOe5Ahl3W0Wtkh1XgOBKxB/nYgAAA"
+  },
+  "animation:Burpees": {
+   "laenge": 24355,
+   "ende": "/1E5JxNG796qoaYOKWa5tGMguEjShmyz7GdTRze9CpESAAA="
+  },
+  "animation:Butterfly_Maschine": {
+   "laenge": 62367,
+   "ende": "VasWn2uCpTq2ahgnnamzX29mZCsvW1QpftpSuoyN/GP1LoAA"
+  },
+  "animation:Crosstrainer": {
+   "laenge": 37327,
+   "ende": "ONbJ/fLQP9SiQUwapAIBBy6JSVII/MQlLg52FlSa9KcAAA=="
+  },
+  "animation:Crunches": {
+   "laenge": 25591,
+   "ende": "tgP3OayjSPGLVBb2M5Ty0ukxteSi7S8c0W9IviMbVi5O4AAA"
+  },
+  "animation:Langhantel_Bizeps": {
+   "laenge": 40871,
+   "ende": "leDUp/7DAdqC9hS63ASblq7BiMvXgfsjsATqpxRBhjRAAA=="
+  },
+  "animation:Dead_Bug": {
+   "laenge": 56087,
+   "ende": "5GACNgs1baX6CytagMGsqoABTR/OQwBBxZhBSX8ied6AAA=="
+  },
+  "animation:Kreuzheben": {
+   "laenge": 43875,
+   "ende": "63mOKodb2pJMy1dFUqoc+H/3Id2qQjjtWRVIGgKG0lxAAAA="
+  },
+  "animation:Dehnen_Beinbeuger": {
+   "laenge": 20823,
+   "ende": "AgABAAAAUiWgAnQBQAAA/vD9jZNGOdqkulyG/ihzZ3AqAAAA"
+  },
+  "animation:Dehnen_Brust": {
+   "laenge": 20535,
+   "ende": "ASoCAAIAAABSJaACdLoAA5gA/ug4vXeLSjX8OVPp3PAAAA=="
+  },
+  "animation:Dehnen_Hueftbeuger": {
+   "laenge": 19799,
+   "ende": "AgAAAFIloAJ0AQ7+AuwA/tItc6VEdcXNkRR+j/u/9ST8AAAA"
+  },
+  "animation:Dehnen_Waden": {
+   "laenge": 21923,
+   "ende": "KgIAAgAAAFIloAJ0ugACL6oAAPUjR/vDaqytv2pgkjJyAAA="
+  },
+  "animation:Dips": {
+   "laenge": 39719,
+   "ende": "tjE28tOIVFb9dYZxS0fzxOkMYg8ZHNhhHNOc5Iv+uwAAAA=="
+  },
+  "animation:Dips_Maschine": {
+   "laenge": 46847,
+   "ende": "TEYHZYDtL1XjR59ZTpQ8vLv/jjxFG3ZHimGiQnnX7qZYWQAA"
+  },
+  "animation:Enges_Bankdruecken_Langhantel": {
+   "laenge": 36995,
+   "ende": "6lnuhvRP+sV9T9SUSg0kZEHuurV/HelJ1m3WyKWDQBqIAAA="
+  },
+  "animation:Facepulls_Kabel": {
+   "laenge": 35791,
+   "ende": "U/FZro+ICY1+snFrRvrRc5YwMQHu8/yUGb2moYoWMAAAAA=="
+  },
+  "animation:Fahrrad_Hometrainer": {
+   "laenge": 31411,
+   "ende": "kSxzGxBbkQbm88ct0gi+hA2laLl6OgZGTrI8kP6Wj5ypgAA="
+  },
+  "animation:Farmers_Walk": {
+   "laenge": 27111,
+   "ende": "3rCdrYJgDngT3fALMWvTp+n9H4lj0glIwzcEuk/e/JAAAA=="
+  },
+  "animation:Faszienrolle_Oberschenkel": {
+   "laenge": 77199,
+   "ende": "vxt+cUfW2HePo1eExBsKCva2ZeCtFwRibYTZFbr98AAAAA=="
+  },
+  "animation:Faszienrolle_Ruecken": {
+   "laenge": 40679,
+   "ende": "HydAh0xTvxvw9YlmGZkewYtIZDZ8sL5Mxo3IrSf1cNwAAA=="
+  },
+  "animation:Wadenheben_stehend": {
+   "laenge": 43623,
+   "ende": "4iWYdbkrlXwORC2B7qp7iMUlICsbongblRxnRf2uomSgAA=="
+  },
+  "animation:Fliegende_Kurzhanteln": {
+   "laenge": 40703,
+   "ende": "dBKy/1ciqREf/of7a+7o1YIfkCXG+okIQ+uBT6qFsftGgAAA"
+  },
+  "animation:Fliegende_am_Kabelzug": {
+   "laenge": 57979,
+   "ende": "0JsvEd4D6FUOAF4IqEzVdIV0RSE99Sk8qX85WffdPYuJAAA="
+  },
+  "animation:Frontheben_Kurzhanteln": {
+   "laenge": 29499,
+   "ende": "tcTGUeh2jjvVsk0kuok3BkvSZcpvRqkNiK8rUDLASvR8jAA="
+  },
+  "animation:Frontkniebeuge": {
+   "laenge": 44235,
+   "ende": "YgkJMqP8F/dCGXfJZZNeFX8js9Y99YhN+2KbBpdqZ1Y8YAA="
+  },
+  "animation:Glute_Bridge": {
+   "laenge": 32647,
+   "ende": "wzhXVkYgZJZI5SS6RigSKjjn2ptaznNKDsomZXfnTEwx8EAA"
+  },
+  "animation:Good_Mornings": {
+   "laenge": 31007,
+   "ende": "jXoRjoOWwhyw1+w37Dl7Xk9X91GnS4Oj65UXld1aBf/CMgAA"
+  },
+  "animation:Hackenschmidt_Kniebeuge": {
+   "laenge": 57715,
+   "ende": "xH6c71xs39QIJjVoMKb57VZOW3nPocNDimtC8x3OKhvYiAA="
+  },
+  "animation:Hammercurls_Kurzhantel": {
+   "laenge": 36343,
+   "ende": "aVBkhYt+Id2hKLrqtyRLSAiVBmfJ7iJMsT6C8yh/8PwAAA=="
+  },
+  "animation:Handgelenk_Curls": {
+   "laenge": 43295,
+   "ende": "jH5GmTP7cM/JAEbZ5UoTchsVVl1Uz3N75UJFbRawO2vBulAA"
+  },
+  "animation:Hip_Thrust_Langhantel": {
+   "laenge": 52519,
+   "ende": "jNEY/QKFvkFLIpD6G49l52ztiVX4gpkqRezBe/PPlJipu+AA"
+  },
+  "animation:Haengen_an_der_Stange": {
+   "laenge": 20379,
+   "ende": "KZv2zl8mEuslaDDOBZtOjOfdJu4kZu/eTt8UMOGzSQYAAAA="
+  },
+  "animation:Kabelrudern_Sitzend": {
+   "laenge": 39347,
+   "ende": "IcMwjxq/7l2KfcH/I4JXCz8VXA5DdJizBkz87UKy/gRcgAA="
+  },
+  "animation:Katze_Kuh": {
+   "laenge": 40939,
+   "ende": "/w3jQv/bYa5HwRceNnkLXFCcYH4xKYD2Wyz8P9/vvx9AAAA="
+  },
+  "animation:Kettlebell_Squat": {
+   "laenge": 32235,
+   "ende": "recCWBydR84Vg3hzhv8JlBemsCI1okmmOukmYmBVm3wAAAA="
+  },
+  "animation:Kettlebell_Swing": {
+   "laenge": 27727,
+   "ende": "9SPmWQgG9IVpNFVgrZoMdbjYfu72cBi67QaWUa4WxBfyAAAA"
+  },
+  "animation:Kickbacks_am_Kabelzug": {
+   "laenge": 49655,
+   "ende": "yujbFtwJuCeHsNHNT2Eym9+zNWusjEzoIBQhe/8WlUAAAA=="
+  },
+  "animation:Klimmzug_Obergriff": {
+   "laenge": 41031,
+   "ende": "18fOedZ5EqfrV81o2pWxU8cInBK/Ghlh9Y1sG2+CVnmdmAAA"
+  },
+  "animation:Klimmzug_Untergriff": {
+   "laenge": 34615,
+   "ende": "uzu06U/lgDD2AGF5aMC/jXQo0guP1TbVxyUzEX6eYLh0AAAA"
+  },
+  "animation:Kniebeuge_Langhantel": {
+   "laenge": 67583,
+   "ende": "H0pUhdxAb5t7g2w5GXhcoe6ksTPwYCR7a0SIvXKMX8AAAA=="
+  },
+  "animation:Konzentrationscurls": {
+   "laenge": 53455,
+   "ende": "z1qcnLigFUbhMMNwnLsWAy7N/LpXd7fkYPO+TvqrxXa6/AAA"
+  },
+  "animation:Kurzhantelrudern_Einarmig": {
+   "laenge": 52895,
+   "ende": "mc3iFOP9m4F2B0chhJYLw5MhaixVd+TAHbkHShGyIIAAAA=="
+  },
+  "animation:Kaefer_Bicycle_Crunches": {
+   "laenge": 46703,
+   "ende": "EeyiyM3a7nVndCOQrEapfXMHXPGOAI2UjRGBAPk4PigAAA=="
+  },
+  "animation:Langhantelrudern": {
+   "laenge": 42795,
+   "ende": "tm4P++yIWAEqB7tOrIIRKaEqSi3b1qngyA+CjiVvNT0AAAA="
+  },
+  "animation:Latziehen_eng_Untergriff": {
+   "laenge": 47503,
+   "ende": "HwsfScokZcY9sGYUm0GeIZI8BlNOKJTN6a0UF+SMaG6NCAAA"
+  },
+  "animation:Latziehen_Obergriff": {
+   "laenge": 45291,
+   "ende": "RpdDflw/NsYUG7ewTjaMwgv3ECAR1SCnWnYw43acL6gAAAA="
+  },
+  "animation:Laufband": {
+   "laenge": 29343,
+   "ende": "SAfOPOrBu7+gevxXLckVSP4Pr8kEbqTHqa5dIJDzGs0BgAAA"
+  },
+  "animation:Laufen_draussen": {
+   "laenge": 24047,
+   "ende": "tiXdElJyAzlPqc7ju1qI/9XcKLUB8LwZGR6OSZDwL8KCnogA"
+  },
+  "animation:Liegestuetze": {
+   "laenge": 37311,
+   "ende": "7Nxf2hQ3+tHycNgQlH7IF/xPe4nTfSnDbP5vlQEGD13nAYAA"
+  },
+  "animation:Schulterdruecken_Langhantel": {
+   "laenge": 36299,
+   "ende": "MssRL927P+wwyhoDapd7qWHoTYMT2DMib+PDdwZIwvpQAAA="
+  },
+  "animation:Mountain_Climbers": {
+   "laenge": 59187,
+   "ende": "M38YuTDZg+5rYxUNNXQWKDvwaMW4J6Z8RMcIXpq+B0DwAAA="
+  },
+  "animation:Nackenheben_Langhantel": {
+   "laenge": 36519,
+   "ende": "B5CcEJyEAvZB117nrickHWgSZkKDU2HoSOkgsEm3rIAAAA=="
+  },
+  "animation:Nordic_Hamstring_Curls": {
+   "laenge": 34847,
+   "ende": "xmtA9dtflVHqYljWIR8Khhz2EXj3jxnplCHq+UDuV2ujgAAA"
+  },
+  "animation:Pallof_Press_Kabel": {
+   "laenge": 38679,
+   "ende": "gARe51uSiOnqHa/tN8iGE8dKshQMZUweKYEwI8OzWQAAAA=="
+  },
+  "animation:Reverse_Butterfly": {
+   "laenge": 54871,
+   "ende": "BwTYKfD2OU0kH9Skg2tC2tRHO/dK8cJUFm4ppH8n0d7vOQAA"
+  },
+  "animation:Reverse_Handgelenk_Curls": {
+   "laenge": 49439,
+   "ende": "Jj12vgrb2XMsKH1HiYCo79n2rVeOb5JBeJYgqCQY9AAAAA=="
+  },
+  "animation:Rudergeraet_Concept_2": {
+   "laenge": 43199,
+   "ende": "wKS1N+/IGIvjEbpp8Slw+NYiOomgTvPjnNy7FZYmO1QLXsAA"
+  },
+  "animation:Sitzendes_Rudern_breit": {
+   "laenge": 67639,
+   "ende": "LYLgiSILLLyLAN2Q9AejUvIBIqpYPJhWTWreUMt2PzUAAA=="
+  },
+  "animation:Rudern_Maschine": {
+   "laenge": 53039,
+   "ende": "w4K1GdF1R6uNFoLu8wH8gVDE36rT9cJdKPdKwbUqXkAAAA=="
+  },
+  "animation:Rumaenisches_Kreuzheben_Langhantel": {
+   "laenge": 43855,
+   "ende": "EOim1GjW+t4JrzLwEDaEeIQkxFd1tY41jobjapaO5TPmAAAA"
+  },
+  "animation:Russian_Twist": {
+   "laenge": 42319,
+   "ende": "YlEF3XBv/TSVXbpPPGj0D5QZh7qCRyw2V89pi1De8O2FfIAA"
+  },
+  "animation:Rueckenstrecker_Hyperextension": {
+   "laenge": 36103,
+   "ende": "WoDL8uuywwxEb2+oXT1r3q3wVbyPoSK2iwt7djMnZlQE/YAA"
+  },
+  "animation:Schraegbankdruecken_Kurzhantel": {
+   "laenge": 48447,
+   "ende": "Yy0wq2FjL4QoPboQ5x4HaqHsIYbehJKafbuRBj8nUAAAAA=="
+  },
+  "animation:Schraegbankdruecken_Langhantel": {
+   "laenge": 50787,
+   "ende": "jYnVQn6O6DIHus0EfTrXNpSKHwIeQE6/zlCblFIFqQGeAAA="
+  },
+  "animation:Schulterdruecken_Kurzhantel": {
+   "laenge": 32027,
+   "ende": "SQPoT0WbRpPDfvg7T4PgFXSBAN8mmmftUbH0eQy01EoAAAA="
+  },
+  "animation:Schulterdruecken_Maschine": {
+   "laenge": 60371,
+   "ende": "pKDQMTtNSmAD076Vtx8r7SKtpkPefEyo2X4HRPQBVQNgAAA="
+  },
+  "animation:Scott_Curls": {
+   "laenge": 44635,
+   "ende": "u0EfRN62Lv5MUtwUITHvS0IPRuYwKqYfpFUnNVvS1EFAAAA="
+  },
+  "animation:Seilspringen": {
+   "laenge": 25815,
+   "ende": "kM8z1eOQFSjV57Rcau+/mDGTMSaHHn7RenSxGvtmNVtKgAAA"
+  },
+  "animation:Seitheben_Kurzhantel": {
+   "laenge": 25463,
+   "ende": "QnHXLMYam0CHQRW+B98OuUj5ocRr3dVDYp8/wnVLuvAAAA=="
+  },
+  "animation:Seitheben_am_Kabelzug": {
+   "laenge": 49179,
+   "ende": "nm8RPlD3s3laasZHJXvEx5vePZZDRgvfzv41U6UlNTnMAAA="
+  },
+  "animation:Seitstuetz": {
+   "laenge": 25243,
+   "ende": "WWQhP+doE2cNcOo6u6i1olNK3QW+Xmf8D+0g9lZ2FGRgHAA="
+  },
+  "animation:Step_Ups": {
+   "laenge": 34299,
+   "ende": "Qaxv8PVQT9rkz5KwZnm/15ouOaKMJyGrT9rdhPpa23IAAAA="
+  },
+  "animation:Stepper": {
+   "laenge": 49127,
+   "ende": "Om7DIh2QSceP/OayKT4RI3yG2EVZR0bNS3x6ZPK1ta0ctAAA"
+  },
+  "animation:Stirndruecken_French_Press": {
+   "laenge": 43799,
+   "ende": "p6Yhzp18AlPUWcSO2BUxDAb4pTpXvRqiK0rSxxy3xizAAA=="
+  },
+  "animation:T_Bar_Rudern": {
+   "laenge": 47387,
+   "ende": "yIh8QhvlOILv83x2Z+Cl8mpp8VZY2Zga5jEZL2ZcThwAAAA="
+  },
+  "animation:Taubenstellung": {
+   "laenge": 40067,
+   "ende": "I5jLmLbtLL3LKmGCfMTPyzYJcqq+i9ElkBGT+DKxlLYMAAA="
+  },
+  "animation:Trizeps_Kickbacks": {
+   "laenge": 52271,
+   "ende": "pRPE7GDGCAjeQHhVHOwUBCC4n+IF5Ksy+6uoddSjOe4WaIAA"
+  },
+  "animation:Trizepsdruecken_Kabelzug": {
+   "laenge": 39399,
+   "ende": "X7y2iSqlbKTMYQRjUnVM23bX8OhofKLHN5Yv5dfCRAIAAA=="
+  },
+  "animation:Trizepsdruecken_am_Kabel_Stange": {
+   "laenge": 44275,
+   "ende": "AfURi8tlq0T9ik3L72QOdD9QrZW77ZfJKNLGBRxpEe/uAAA="
+  },
+  "animation:Unterarmstuetz_Plank": {
+   "laenge": 19139,
+   "ende": "hHxh9EBW7UqMaYzFZ8WRByGatOlwJ0z/guonbY5JEz/AAAA="
+  },
+  "animation:Vorgebeugtes_Seitheben": {
+   "laenge": 42767,
+   "ende": "8CzEzQHWCNxVF+Pbxp/2Q1uyEMeCldXOdt3eYNC7dQAAAA=="
+  },
+  "animation:Wadenheben_Kurzhanteln": {
+   "laenge": 35463,
+   "ende": "bafMwZu/5cq4DmNLSgXDePD9zLP+ElpPriY13OG60AAAAA=="
+  },
+  "animation:Wadenheben_an_der_Beinpresse": {
+   "laenge": 54835,
+   "ende": "g3dsWr19yiylwayA3Hfpvdu1Wp9Fg4TGezx3IQb645aYiAA="
+  },
+  "animation:Wadenheben_sitzend": {
+   "laenge": 47251,
+   "ende": "mcmDfw1oCBKBXFkK5qcrE6l0Ee5BDuax1Zb0O7JMknvgAAA="
+  },
+  "animation:Wandsitz": {
+   "laenge": 25567,
+   "ende": "apvArHRC8639ILwIAlY6tKs8C7z+qIuqmD9QDN/fbwAAAA=="
+  },
+  "animation:Ueberkopf_Trizepsdruecken": {
+   "laenge": 22679,
+   "ende": "d+JbAvO6eUA6irwmI+6vHoKJv42YyVofyxKjKSNzBgAAAA=="
+  },
+  "animation:Ueberkopf_Trizepsstrecken_Kabel": {
+   "laenge": 38267,
+   "ende": "hz5GTTzNgwJ8oyc34iIvpSAHA7kpdKuPn3PBEs41DzwqAAA="
+  },
+  "animation:Ueberzuege_am_Kabelzug": {
+   "laenge": 43387,
+   "ende": "p82/o+b7QWmxslBr5V/m65kUDg6rNYc2m/0RL6+dOoIAAAA="
+  }
+ }
+}
